@@ -2173,6 +2173,30 @@
         }
       ],
       "ts": 1796724498112
+    },
+    {
+      "user": "karsten",
+      "month": "2026-12",
+      "totals": {
+        "nahrungsmittel": 291.34,
+        "hobby": 26.97,
+        "geschenke": 0,
+        "pflegemittel": 8.6,
+        "bildung": 0,
+        "kinder": 110.44,
+        "einrichtung": 80.89,
+        "buero": 0,
+        "auto": 4.7,
+        "grossausgabe": 457.88
+      },
+      "grosse": [
+        {
+          "date": "2026-12-02",
+          "amount": 457.88,
+          "note": "Geschenk Judith"
+        }
+      ],
+      "ts": 1796744523959
     }
   ]
 }

@@ -2454,6 +2454,24 @@
         }
       ],
       "ts": 1796756760085
+    },
+    {
+      "user": "judith",
+      "month": "2026-12",
+      "totals": {
+        "nahrungsmittel": 68.24,
+        "hobby": 87.59,
+        "geschenke": 0,
+        "pflegemittel": 12.25,
+        "bildung": 0,
+        "kinder": 66,
+        "einrichtung": 0,
+        "buero": 0,
+        "auto": 0,
+        "grossausgabe": 0
+      },
+      "grosse": [],
+      "ts": 1796756762192
     }
   ]
 }

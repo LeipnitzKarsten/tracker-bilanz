@@ -6424,6 +6424,35 @@
         }
       ],
       "ts": 1798106149382
+    },
+    {
+      "user": "karsten",
+      "month": "2026-12",
+      "totals": {
+        "nahrungsmittel": 932,
+        "hobby": 105,
+        "geschenke": 70.85,
+        "pflegemittel": 8.6,
+        "bildung": 0,
+        "kinder": 153.84,
+        "einrichtung": 110.88,
+        "buero": 47.77,
+        "auto": 156.6,
+        "grossausgabe": 679.33
+      },
+      "grosse": [
+        {
+          "date": "2026-12-02",
+          "amount": 457.88,
+          "note": "Geschenk Judith"
+        },
+        {
+          "date": "2026-12-24",
+          "amount": 221.45,
+          "note": "Switch 2 Spiele"
+        }
+      ],
+      "ts": 1798179230060
     }
   ]
 }

@@ -116,6 +116,24 @@
         }
       ],
       "ts": 1798812897799
+    },
+    {
+      "user": "karsten",
+      "month": "2027-01",
+      "totals": {
+        "nahrungsmittel": 0,
+        "hobby": 0,
+        "geschenke": 0,
+        "pflegemittel": 0,
+        "bildung": 0,
+        "kinder": 5.99,
+        "einrichtung": 0,
+        "buero": 0,
+        "auto": 0,
+        "grossausgabe": 0
+      },
+      "grosse": [],
+      "ts": 1798812900329
     }
   ]
 }
